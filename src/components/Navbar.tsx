@@ -2,6 +2,7 @@
 
 import { useSession, signOut } from "next-auth/react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 export function Navbar() {
@@ -13,8 +14,16 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
           <div className="flex items-center gap-8">
-            <Link href="/" className="text-xl font-bold text-blue-600">
-              SkillDost
+            <Link href="/" className="flex items-center gap-2.5">
+              <Image
+                src="https://yt3.googleusercontent.com/AYkmqM1WLvgkcCxgG-ueWKa996bkx8BCipUKDGbqkb7cq8CF4ErBtHGhTu4opnqAEzWrn4s_dg=s160-c-k-c0x00ffffff-no-rj"
+                alt="RLAI Logo"
+                width={32}
+                height={32}
+                className="rounded-full"
+                unoptimized
+              />
+              <span className="text-xl font-bold text-blue-600">SkillDost</span>
             </Link>
             {session && (
               <>
